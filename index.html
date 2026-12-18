@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResumeAI - Smart Resume Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">Resume<span>AI.</span></div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#analyzer">Analyzer</a>
+        <a href="#features">Features</a>
+    </nav>
+    <a href="#analyzer" class="nav-btn">Get Started</a>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="tag">SMART CAREER TOOL</span>
+        <h1>Make Your Resume<br>
+            <span>Stand Out.</span>
+        </h1>
+        <p>
+            Analyze your resume, check ATS compatibility,
+            identify missing skills and improve your chances
+            of getting shortlisted.
+        </p>
+        <a href="#analyzer" class="primary-btn">Analyze My Resume →</a>
+    </div>
+
+    <div class="hero-card">
+        <div class="card-top">
+            <span>RESUME INSIGHTS</span>
+            <span class="status">● LIVE DEMO</span>
+        </div>
+        <div class="score-circle">
+            <div>
+                <h2>85%</h2>
+                <small>Sample Score</small>
+            </div>
+        </div>
+        <div class="progress-item">
+            <span>Skills Match</span>
+            <div class="progress"><span style="width:85%"></span></div>
+        </div>
+        <div class="progress-item">
+            <span>Resume Quality</span>
+            <div class="progress"><span style="width:75%"></span></div>
+        </div>
+        <div class="progress-item">
+            <span>ATS Readiness</span>
+            <div class="progress"><span style="width:90%"></span></div>
+        </div>
+    </div>
+</section>
+
+<section class="analyzer-section" id="analyzer">
+    <div class="section-heading">
+        <span class="tag">RESUME ANALYZER</span>
+        <h2>Analyze Your Resume</h2>
+        <p>Upload your resume and enter the job description to get started.</p>
+    </div>
+
+    <div class="analyzer-container">
+        <div class="upload-box">
+            <div class="upload-icon">↑</div>
+            <h3>Upload Your Resume</h3>
+            <p>Choose a PDF file from your device</p>
+
+            <input type="file" id="resumeFile" accept=".pdf">
+            <label for="resumeFile" class="upload-btn">Choose PDF</label>
+
+            <p id="fileName" class="file-name">No file selected</p>
+        </div>
+
+        <div class="job-box">
+            <h3>Job Description</h3>
+            <p>Paste the job description for better matching.</p>
+            <textarea id="jobDescription"
+                placeholder="Paste the job description here..."></textarea>
+        </div>
+    </div>
+
+    <button id="analyzeBtn" class="analyze-btn">
+        Analyze Resume →
+    </button>
+
+    <p id="message" class="message"></p>
+
+    <div id="results" class="results hidden">
+        <h2>Analysis Results</h2>
+
+        <div class="score-card">
+            <div class="score-number" id="score">0%</div>
+            <div>
+                <h3>Resume Match Score</h3>
+                <p id="scoreMessage">Analysis completed</p>
+            </div>
+        </div>
+
+        <div class="result-grid">
+            <div class="result-card">
+                <h3>Matched Skills</h3>
+                <div id="matchedSkills"></div>
+            </div>
+
+            <div class="result-card">
+                <h3>Missing Skills</h3>
+                <div id="missingSkills"></div>
+            </div>
+
+            <div class="result-card">
+                <h3>Resume Strengths</h3>
+                <div id="strengths"></div>
+            </div>
+
+            <div class="result-card">
+                <h3>Improvement Tips</h3>
+                <div id="suggestions"></div>
+            </div>
+        </div>
+
+        <button onclick="window.print()" class="download-btn">
+            Download Report / Print
+        </button>
+    </div>
+</section>
+
+<section class="features-section" id="features">
+    <div class="section-heading">
+        <span class="tag">WHY RESUMEAI?</span>
+        <h2>Everything You Need</h2>
+        <p>Simple tools to help improve your resume.</p>
+    </div>
+
+    <div class="feature-grid">
+        <div class="feature-card">
+            <div class="feature-icon">📊</div>
+            <h3>ATS Score</h3>
+            <p>Check your resume's keyword match with a job description.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">🎯</div>
+            <h3>Skill Matching</h3>
+            <p>Identify relevant skills and missing job keywords.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">💡</div>
+            <h3>Smart Suggestions</h3>
+            <p>Get useful tips to improve your resume quality.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="logo">Resume<span>AI.</span></div>
+    <p>© 2026 ResumeAI. Built for smarter careers.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
